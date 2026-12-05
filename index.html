@@ -4,18 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Michroma&display=swap"
+      rel="stylesheet"
+    />
     <title>Avengers: Doomsday</title>
   </head>
   <body>
-    <div class="live-bg">
-      <iframe
-        src="https://www.youtube.com/embed/f17J3AXVK5w?autoplay=1&mute=1&controls=0&loop=1&playlist=f17J3AXVK5w&playsinline=1&rel=0&iv_load_policy=3&disablekb=1"
-        title="YouTube video player"
-        frameborder="0"
-        allow="autoplay; encrypted-media"
-        frameborder="0"
-      ></iframe>
+    <div class="countdown michroma">
+      <div class="timer-container">
+        <div class="days-c"><span id="days">00</span><span>DAYS</span></div>
+        <div class="hours-c"><span id="hours">00</span><span>HOURS</span></div>
+        <div class="mins-c"><span id="mins">00</span><span>MINUTES</span></div>
+        <div class="secs-c"><span id="secs">00</span><span>SECONDS</span></div>
+      </div>
     </div>
-    <main></main>
+    <main class="chars">
+      <h1 class="serif">Superheroes in Doomsday:</h1>
+      <div id="roster"></div>
+    </main>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -1,18 +1,54 @@
-.live-bg {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  z-index: -2;
-  pointer-events: none;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-.live-bg iframe {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100vw;
-  height: 56.25vw; /* 16:9 */
-  min-height: 100vh;
-  min-width: 177.78vh;
-  transform: translate(-50%, -50%) scale(1.2);
+.serif {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
 }
+
+.serif-italic {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.michroma {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.countdown {
+  min-height: 100vh;
+  min-width: 100vw;
+  background-image: url("./doom.webp");
+  background-size: cover;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-container {
+  display: flex;
+  gap: 2rem;
+  translate: 0 180%;
+}
+
+.days-c,.hours-c,.mins-c,.secs-c {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+#days,#hours,#mins,#secs {
+  font-size: 3.25rem;
+}
+
+
