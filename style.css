@@ -21,6 +21,23 @@
   font-style: normal;
 }
 
+.cinzel-decorative {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.metamorphous {
+  font-family: "Metamorphous", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sekuya {
+  font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
 
 .countdown {
   min-height: 100vh;
@@ -51,4 +68,76 @@
   font-size: 3.25rem;
 }
 
+.chars {
+  background: #111;
+  color: #eee;
+  padding: 2.5rem 4rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
 
+.chars h1 {
+  font-size: 4rem;
+}
+
+.team {
+  margin-top: 2rem;
+
+}
+
+.team h2 {
+  margin-bottom: 0.75rem;
+  font-size: 3rem;
+}
+
+.char-grid {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.char-grid li {
+  flex: 1;
+  min-width: 0;
+}
+
+.char-grid img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.char-grid p {
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.team h2 {
+  padding-left: 8px;
+  border-left: 3px solid;
+}
+
+/* Avengers */
+.team:nth-child(1) h2 {
+  color: #d98b80;
+}
+
+/* X men */
+.team:nth-child(2) h2 {
+  color: #d4b36c;
+}
+
+/* Fantastic Four */
+.team:nth-child(3) h2 {
+  color: #86b4d1
+}
+
+/* Wakanda */
+.team:nth-child(4) h2 {
+  color: #b49acb;
+} 
+
+.title {
+  position: absolute;
+  font-size: 5rem;
+  translate: 0 -100%
+} 

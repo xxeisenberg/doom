@@ -23,4 +23,45 @@ const ffour = [
   "Human Torch",
   "The Thing",
 ];
-const wakanda = ["Black Panther (Shuri)", "M’Baku"];
+const wakanda = ["Black Panther (Shuri)", "M'Baku"];
+
+const teams = [
+  ["Avengers", avengers],
+  ["X-Men", xmen],
+  ["Fantastic Four", ffour],
+  ["Wakanda", wakanda],
+];
+
+for (const [team, characters] of teams) {
+  const section = document.createElement("section");
+  section.className = "team";
+  section.dataset.team = team;
+
+  const heading = document.createElement("h2");
+  heading.textContent = team;
+  heading.className = "cinzel-decorative";
+
+  const grid = document.createElement("ul");
+  grid.className = "char-grid";
+
+  for (const name of characters) {
+    const filename = name.toLocaleLowerCase();
+
+    const card = document.createElement("li");
+
+    const photo = document.createElement("img");
+    photo.src = `./images/charaters/${filename}.webp`;
+    photo.alt = "";
+    photo.loading = "lazy";
+
+    const label = document.createElement("p");
+    label.textContent = name;
+    label.className = "metamorphous";
+
+    card.append(photo, label);
+    grid.append(card);
+  }
+
+  section.append(heading, grid);
+  roster.append(section);
+}
