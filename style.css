@@ -55,6 +55,7 @@
   display: flex;
   gap: 2rem;
   translate: 0 180%;
+  user-select: none;
 }
 
 .days-c,.hours-c,.mins-c,.secs-c {
@@ -139,5 +140,6 @@
 .title {
   position: absolute;
   font-size: 5rem;
-  translate: 0 -100%
+  translate: 0 -100%;
+  user-select: none;
 } 
